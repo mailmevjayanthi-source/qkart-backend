@@ -60,7 +60,7 @@ const handleError = (res, err) => {
     return res.status(500).json({
         success: false,
         message:
-            'Something went wrong. Check the backend console for more details'
+            err.message
     });
 };
 
